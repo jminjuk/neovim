@@ -17,7 +17,19 @@ return {
                         ["<C-n>"] = actions.move_selection_previous,
                         ["<C-p>"] = actions.move_selection_next,
                     }
-                }
+                },
+                layout_strategy = 'center',
+                preview = false, -- I don't like it :(
+                layout_config = {
+                    center = {
+                        height = 0.3,
+                        prompt_position = "top",
+                        width = 0.5
+                    }
+                },
+                border=false,
+                -- borderchars = { "-", "|", "-", "|", "/", "\\", "/", "\\"},
+                winblend = 20
             }
         })
 

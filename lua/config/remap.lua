@@ -1,4 +1,4 @@
--- open Oil (change with something beter later)
+-- open Oil
 vim.keymap.set("n", "<leader>o", "<cmd>Oil<CR>", { desc = "Open [O]il" })
 
 -- open Lazy
@@ -6,7 +6,6 @@ vim.keymap.set("n", "<leader>l", vim.cmd.Lazy, { desc = "Open Lazy" })
 
 -- open Mason
 vim.keymap.set("n", "<leader>m", vim.cmd.Mason, { desc = "Open Mason" })
-
 
 -- simple file manipulation shortcuts
 vim.keymap.set("n", ";w", "<cmd>w<CR>", { desc = "[W]rite"})
@@ -27,3 +26,4 @@ vim.keymap.set("v", "K", ":m '<-2<CR>gv=gv", { desc = "Move selection up" })
 -- Jump through tags
 vim.keymap.set("n", ";f", "<c-]>", { desc = "[F]ollow tag" }) -- follow the tag
 vim.keymap.set("n", ";n", "<c-t>", { desc = "[N]evermind (go tag back)" }) -- go one tag back
+
