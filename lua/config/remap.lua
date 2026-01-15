@@ -24,6 +24,10 @@ vim.keymap.set("v", "J", ":m '>+1<CR>gv=gv", { desc = "Move selection down" })
 vim.keymap.set("v", "K", ":m '<-2<CR>gv=gv", { desc = "Move selection up" })
 
 -- Jump through tags
-vim.keymap.set("n", ";f", "<c-]>", { desc = "[F]ollow tag" }) -- follow the tag
-vim.keymap.set("n", ";n", "<c-t>", { desc = "[N]evermind (go tag back)" }) -- go one tag back
+vim.keymap.set("n", ";f", "<C-]>", { desc = "[F]ollow tag" }) -- follow the tag
+vim.keymap.set("n", ";n", "<C-t>", { desc = "[N]evermind (go tag back)" }) -- go onettag back
+
+-- terminal
+vim.keymap.set("n", ";t", "<cmd>botright vsplit | terminal<CR>a", { desc = "[T]erminal" }) -- opens a terminal
+vim.keymap.set("t", ";t", "<C-\\><C-n><cmd>q<CR>", { desc = "[T]erminal" }) -- closes terminal and window
 
