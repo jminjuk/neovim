@@ -41,7 +41,7 @@ vim.opt.colorcolumn = "100"
 vim.opt.isfname:append("@-@")
 
 -- shell
-vim.opt.shell = "/usr/bin/fish"
+vim.opt.shell = "/usr/bin/zsh"
 
 -- copy/paste
 vim.api.nvim_set_option_value("clipboard", "unnamedplus", {})
