@@ -43,6 +43,7 @@ vim.pack.add({
         {src = "https://github.com/neovim/nvim-lspconfig"},
         {src = "https://github.com/nvim-mini/mini.pick"},
         {src = "https://github.com/stevearc/oil.nvim"},
+        {src = "https://github.com/folke/flash.nvim"},
 })
 
 ------------------------------------------------------------------------
@@ -78,6 +79,10 @@ vim.keymap.set("n", ";h", ":Pick help<CR>")
 
 -- Oil
 vim.keymap.set("n", ";o", ":Oil<CR>")
+
+-- Falsh
+vim.keymap.set({"n", "x", "o"}, ";s", function() require("flash").jump() end)
+
 
 
 ------------------------------------------------------------------------
@@ -120,5 +125,17 @@ require("oil").setup({
         -- ["gx"] = "actions.open_external",
         -- ["g."] = { "actions.toggle_hidden", mode = "n" },
         -- ["g\\"] = { "actions.toggle_trash", mode = "n" },
+    },
+})
+
+-- Flash
+require("flash").setup({
+    modes = {
+        char = {
+            enabled = false,
+        },
+        search = {
+            enabled = false,
+        },
     },
 })
